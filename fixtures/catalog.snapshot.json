@@ -1,0 +1,132 @@
+{
+  "format": "columnar-encoding-validator-snapshot",
+  "formatVersion": 1,
+  "name": "catalog",
+  "rowCount": 30,
+  "columns": [
+    {
+      "id": "region",
+      "name": "region",
+      "dataType": "string",
+      "encodingVersion": 1,
+      "chunks": [
+        {
+          "id": "region-0",
+          "range": {
+            "start": 0,
+            "end": 16
+          },
+          "rowCount": 16,
+          "encoding": "dictionary",
+          "compression": "deflate",
+          "blocks": [
+            {
+              "compression": "deflate",
+              "dataBase64": "eJxzdnYLY2RkFGBgYGBhYGFITSwuYWEoTy0uYWUAADhoBLc="
+            },
+            {
+              "compression": "deflate",
+              "dataBase64": "eJzLyy8qyWBlKM4vLclobGBkYmZgZIKQzABthAV6"
+            }
+          ]
+        },
+        {
+          "id": "region-1",
+          "range": {
+            "start": 16,
+            "end": 30
+          },
+          "rowCount": 14,
+          "encoding": "rle",
+          "compression": "deflate",
+          "blocks": [
+            {
+              "compression": "deflate",
+              "dataBase64": "eJxzdnYLY2Ri5GNgYGBhYGFITSwuYWEoTy0uYWXIyy8qyWBlKM4vLcngYGFmYAEpYWRhYAIABLsJNw=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "status",
+      "dataType": "string",
+      "encodingVersion": 2,
+      "chunks": [
+        {
+          "id": "status-a",
+          "range": {
+            "start": 0,
+            "end": 16
+          },
+          "rowCount": 16,
+          "encoding": "dictionary",
+          "compression": "deflate",
+          "blocks": [
+            {
+              "compression": "deflate",
+              "dataBase64": "eJxN07mNVVEURNH3exCDRSJIfc987JYIAZ8YGmKEsPBebW9btax6f//x8/G4vl3X9e/6fH38/vX7z8f3t7vOXXaX3xV35V11V981d+2Xe/lNeZSmdGUoU1nKVo5SmkkzaSbNpJk0k2bSTJpJM2kuzaW5NJfm0lyaS3NpLs2lhbSQFtJCWkgLaSEtpIW0kJbSUlpKS2kpLaWltJSW0lJaSStpJa2klbSSVtJKWkkraS2tpbW0ltbSWlpLa2ktraWNtJE20kbaSBtpI22kjbSRttJW2kpbaSttpa20lbbSdr/q3W/ogza0owOd6EI3etBwD9wD98A9cA/cA/fAPXAP3APX4Bpcg2twDa7BNbgG1+AaXIfrcB2uw3W4DtfhOlyH63ADbsANuAE34AbcgBtwA27ATbgJN+Em3ISbcBNuwk24CbfgFtyCW3ALbsEtuAW34BbchttwG27DbbgNt+E23IbbcAfuwB24A3fgDtyBO3AH7sBduAt34S7chbtwF+7CXbi71+vfp0+P5+vl6fF6PT+9/AfALKD/"
+            }
+          ]
+        },
+        {
+          "id": "status-b",
+          "range": {
+            "start": 16,
+            "end": 30
+          },
+          "rowCount": 14,
+          "encoding": "dictionary",
+          "compression": "deflate",
+          "blocks": [
+            {
+              "compression": "deflate",
+              "dataBase64": "eJxzdnYLY2Rk5GNgYGBhYGHIL0jNY2bISy1nY0jOyS9OTeFgSCxKzsgsS01xYGBgZGKGYwBCLwpb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tier",
+      "name": "tier",
+      "dataType": "string",
+      "encodingVersion": 2,
+      "chunks": [
+        {
+          "id": "tier-0",
+          "range": {
+            "start": 0,
+            "end": 16
+          },
+          "rowCount": 16,
+          "encoding": "dictionary",
+          "compression": "deflate",
+          "blocks": [
+            {
+              "compression": "deflate",
+              "dataBase64": "eJxzdnYLY2JkFGBgYGBmYGNIKsrPq0plYUjPz0lhYyjOzClLLWJpYGBkYGSCIwD57wim"
+            }
+          ]
+        },
+        {
+          "id": "tier-1",
+          "range": {
+            "start": 16,
+            "end": 30
+          },
+          "rowCount": 14,
+          "encoding": "rle",
+          "compression": "deflate",
+          "blocks": [
+            {
+              "compression": "deflate",
+              "dataBase64": "eJxzdnYLY2Ji4GNgYGBiYGFIz89JYWMozswpSy1i4mBgYwQAVN8FjQ=="
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

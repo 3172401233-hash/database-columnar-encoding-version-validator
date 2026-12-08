@@ -1,0 +1,28 @@
+{
+  "name": "database-columnar-encoding-version-validator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Validate columnar chunk encoding-version migration, decode ranges, visible values and query events (Node.js 24, node:test, no real database).",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:fixture": "node scripts/build-fixture.mjs",
+    "bench": "node scripts/benchmark.mjs",
+    "validate": "node src/cli.js validate",
+    "query": "node src/cli.js query",
+    "events": "node src/cli.js events fixtures/query-events.sample.json"
+  },
+  "keywords": [
+    "columnar",
+    "encoding",
+    "dictionary",
+    "rle",
+    "bitmap",
+    "migration",
+    "node-test"
+  ],
+  "license": "MIT"
+}

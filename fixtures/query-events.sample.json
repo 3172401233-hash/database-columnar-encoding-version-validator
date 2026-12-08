@@ -1,0 +1,218 @@
+{
+  "source": "Synthetic capture of the new query layer scanning the local catalog snapshot. No database connection.",
+  "queryId": "sample-new-query-layer-001",
+  "events": [
+    {
+      "seq": 1,
+      "type": "query:start",
+      "queryId": "sample-new-query-layer-001",
+      "table": "catalog",
+      "columns": ["region", "status", "tier"],
+      "interpretation": "metadata",
+      "rowCount": 30
+    },
+    {
+      "seq": 2,
+      "type": "column:begin",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "region",
+      "columnName": "region",
+      "declaredVersion": 1
+    },
+    {
+      "seq": 3,
+      "type": "chunk:scan",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "region",
+      "chunkId": "region-0",
+      "range": { "start": 0, "end": 16 },
+      "declaredVersion": 1,
+      "interpretVersion": 1,
+      "encoding": "dictionary",
+      "rowCount": 16
+    },
+    {
+      "seq": 4,
+      "type": "chunk:decoded",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "region",
+      "chunkId": "region-0",
+      "ok": true,
+      "markerVersion": 1,
+      "decodableRange": { "startRow": 0, "endRow": 16 },
+      "visibleCount": 16,
+      "nullCount": 3
+    },
+    {
+      "seq": 5,
+      "type": "chunk:scan",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "region",
+      "chunkId": "region-1",
+      "range": { "start": 16, "end": 30 },
+      "declaredVersion": 1,
+      "interpretVersion": 1,
+      "encoding": "rle",
+      "rowCount": 14
+    },
+    {
+      "seq": 6,
+      "type": "chunk:decoded",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "region",
+      "chunkId": "region-1",
+      "ok": true,
+      "markerVersion": 1,
+      "decodableRange": { "startRow": 16, "endRow": 30 },
+      "visibleCount": 14,
+      "nullCount": 2
+    },
+    {
+      "seq": 7,
+      "type": "column:end",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "region",
+      "decodedCells": 30,
+      "errors": 0
+    },
+    {
+      "seq": 8,
+      "type": "column:begin",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "status",
+      "columnName": "status",
+      "declaredVersion": 2
+    },
+    {
+      "seq": 9,
+      "type": "chunk:scan",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "status",
+      "chunkId": "status-a",
+      "range": { "start": 0, "end": 16 },
+      "declaredVersion": 2,
+      "interpretVersion": 2,
+      "encoding": "dictionary",
+      "rowCount": 16
+    },
+    {
+      "seq": 10,
+      "type": "chunk:error",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "status",
+      "chunkId": "status-a",
+      "ok": false,
+      "code": "DICTIONARY_ID_OUT_OF_RANGE",
+      "message": "Dictionary ID 327 is out of range for dictionary size 200",
+      "field": "dictionary.ids[2]",
+      "offset": 231,
+      "decodableRange": { "startRow": 0, "endRow": 2 },
+      "visibleCount": 2
+    },
+    {
+      "seq": 11,
+      "type": "chunk:scan",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "status",
+      "chunkId": "status-b",
+      "range": { "start": 16, "end": 30 },
+      "declaredVersion": 2,
+      "interpretVersion": 2,
+      "encoding": "dictionary",
+      "rowCount": 14
+    },
+    {
+      "seq": 12,
+      "type": "chunk:decoded",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "status",
+      "chunkId": "status-b",
+      "ok": true,
+      "markerVersion": 1,
+      "decodableRange": { "startRow": 16, "endRow": 30 },
+      "visibleCount": 14,
+      "nullCount": 1
+    },
+    {
+      "seq": 13,
+      "type": "column:end",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "status",
+      "decodedCells": 16,
+      "errors": 1
+    },
+    {
+      "seq": 14,
+      "type": "column:begin",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "tier",
+      "columnName": "tier",
+      "declaredVersion": 2
+    },
+    {
+      "seq": 15,
+      "type": "chunk:scan",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "tier",
+      "chunkId": "tier-0",
+      "range": { "start": 0, "end": 16 },
+      "declaredVersion": 2,
+      "interpretVersion": 2,
+      "encoding": "dictionary",
+      "rowCount": 16
+    },
+    {
+      "seq": 16,
+      "type": "chunk:decoded",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "tier",
+      "chunkId": "tier-0",
+      "ok": true,
+      "markerVersion": 2,
+      "decodableRange": { "startRow": 0, "endRow": 16 },
+      "visibleCount": 16,
+      "nullCount": 2
+    },
+    {
+      "seq": 17,
+      "type": "chunk:scan",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "tier",
+      "chunkId": "tier-1",
+      "range": { "start": 16, "end": 30 },
+      "declaredVersion": 2,
+      "interpretVersion": 2,
+      "encoding": "rle",
+      "rowCount": 14
+    },
+    {
+      "seq": 18,
+      "type": "chunk:decoded",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "tier",
+      "chunkId": "tier-1",
+      "ok": true,
+      "markerVersion": 2,
+      "decodableRange": { "startRow": 16, "endRow": 30 },
+      "visibleCount": 14,
+      "nullCount": 0
+    },
+    {
+      "seq": 19,
+      "type": "column:end",
+      "queryId": "sample-new-query-layer-001",
+      "columnId": "tier",
+      "decodedCells": 30,
+      "errors": 0
+    },
+    {
+      "seq": 20,
+      "type": "query:complete",
+      "queryId": "sample-new-query-layer-001",
+      "totalRows": 30,
+      "emittedRows": 30,
+      "errorCount": 1,
+      "degraded": true
+    }
+  ]
+}
